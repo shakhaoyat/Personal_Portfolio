@@ -4,54 +4,121 @@
 <head>
       <meta charset="UTF-8">
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <title>IoT Fire Safety System | Shakhaoyat</title>
+      <title>IoT Fire Safety System | Shakhaoyat Hossain Chad</title>
       <script src="https://cdn.tailwindcss.com"></script>
       <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+      <script>
+            tailwind.config = {
+                  theme: {
+                        extend: {
+                              colors: {
+                                    obsidian: '#080808',
+                                    charcoal: '#101010',
+                                    surface: '#151515',
+                                    ivory: '#F5F5F5',
+                                    muted: '#999999',
+                                    hairline: '#292929',
+                                    champagne: '#C6A875',
+                              },
+                              fontFamily: {
+                                    sans: ['Plus Jakarta Sans', 'sans-serif'],
+                                    serif: ['Cormorant Garamond', 'Georgia', 'serif'],
+                                    mono: ['JetBrains Mono', 'monospace'],
+                              }
+                        }
+                  }
+            }
+      </script>
+      <style>
+            body {
+                  background-color: #080808;
+                  color: #F5F5F5;
+            }
+      </style>
 </head>
 
-<body class="bg-dark text-gray-100 font-sans">
-      <header class="p-4 border-b border-white/10">
-            <div class="max-w-7xl mx-auto flex items-center justify-between">
-                  <a href="index.html" class="font-mono text-sm text-cyan-300">← Back to Projects</a>
-                  <a href="https://www.linkedin.com/posts/shakhaoyat12_microcontrollerlab-iot-firesafety-activity-7270433675081580545-eIjt"
-                        target="_blank" class="font-mono text-sm text-cyan-300">Live Post</a>
+<body class="bg-obsidian text-ivory font-sans antialiased">
+      <header class="sticky top-0 z-40 border-b border-hairline bg-obsidian/90 backdrop-blur-md">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+                  <a href="index.html#projects"
+                        class="flex items-center gap-3.5 text-xs uppercase tracking-[0.2em] text-muted hover:text-champagne transition-colors">
+                        <span
+                              class="w-10 h-10 border border-hairline bg-surface flex items-center justify-center font-serif text-lg text-ivory">SC</span>
+                        <span>Back to Projects</span>
+                  </a>
+                  <a href="index.html#contact"
+                        class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 border border-hairline text-[11px] uppercase tracking-[0.2em] text-ivory hover:border-champagne hover:text-champagne transition-colors">
+                        Contact
+                  </a>
             </div>
       </header>
 
-      <main class="max-w-4xl mx-auto p-8">
-            <h1 class="text-3xl font-bold mb-4">IoT-based Fire Safety Alert System</h1>
-            <p class="text-gray-300 mb-6">A real-time fire detection project with GSM alerts, buzzer notifications, and
-                  Arduino-focused hardware logic.</p>
-
-            <img src="./image/projects/IoT-based Fire Safety Alert System.jpg" alt="Fire Safety System"
-                  class="w-full rounded-xl shadow-lg mb-6">
-
-            <section class="space-y-4">
-                  <h2 class="text-xl font-semibold">Highlights</h2>
-                  <ul class="list-disc pl-5 text-gray-300">
-                        <li>Sensor-driven real-time detection and alerting.</li>
-                        <li>GSM module integration for remote notifications.</li>
-                        <li>On-device buzzer and visual alerts for immediate response.</li>
-                  </ul>
-
-                  <h3 class="text-lg font-semibold mt-4">Tech</h3>
-                  <div class="flex gap-2 flex-wrap">
-                        <span class="px-3 py-1 bg-blue-600/20 rounded text-sm">Arduino Uno</span>
-                        <span class="px-3 py-1 bg-green-600/20 rounded text-sm">GSM Module</span>
-                        <span class="px-3 py-1 bg-cyan-600/20 rounded text-sm">C++</span>
+      <main class="max-w-7xl mx-auto px-6 lg:px-10 py-14 lg:py-24">
+            <section class="grid lg:grid-cols-12 gap-12 items-center pb-16 border-b border-hairline">
+                  <div class="lg:col-span-6 space-y-6">
+                        <div class="flex items-center gap-3">
+                              <span class="w-6 h-px bg-champagne"></span>
+                              <span class="text-[11px] font-mono uppercase tracking-[0.24em] text-champagne">
+                                    IoT Hardware Case Study
+                              </span>
+                        </div>
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-serif font-medium leading-[1.05] tracking-[-0.02em] text-ivory">
+                              <span class="block text-sm font-mono uppercase tracking-[0.22em] text-muted mb-4">Fire Safety System</span>
+                              A real-time fire detection project with GSM alerts, buzzer notifications, and Arduino-focused hardware logic.
+                        </h1>
+                        <div class="flex flex-wrap gap-3 pt-2">
+                              <a href="https://www.linkedin.com/posts/shakhaoyat12_microcontrollerlab-iot-firesafety-activity-7270433675081580545-eIjt"
+                                    target="_blank"
+                                    class="inline-flex items-center gap-2.5 px-6 py-3.5 bg-ivory text-obsidian text-xs uppercase tracking-[0.2em] font-semibold hover:bg-champagne transition-colors">
+                                    <span>View Post</span>
+                                    <i class="fas fa-arrow-up-right-from-square text-[10px]"></i>
+                              </a>
+                              <a href="https://github.com/shakhaoyat" target="_blank"
+                                    class="inline-flex items-center gap-2.5 px-6 py-3.5 border border-hairline text-ivory text-xs uppercase tracking-[0.2em] hover:border-champagne hover:text-champagne transition-colors">
+                                    <i class="fab fa-github"></i>
+                                    <span>GitHub</span>
+                              </a>
+                        </div>
                   </div>
+                  <div class="lg:col-span-6">
+                        <div class="border border-hairline bg-charcoal p-3">
+                              <img src="./image/projects/IoT-based Fire Safety Alert System.jpg" alt="Fire Safety System"
+                                    class="w-full object-cover border border-hairline">
+                        </div>
+                  </div>
+            </section>
 
-                  <div class="mt-6 flex gap-3">
-                        <a href="https://www.linkedin.com/posts/shakhaoyat12_microcontrollerlab-iot-firesafety-activity-7270433675081580545-eIjt"
-                              target="_blank" class="px-4 py-2 bg-orange-500 text-dark rounded font-semibold">View
-                              Post</a>
-                        <a href="https://github.com/shakhaoyat" target="_blank"
-                              class="px-4 py-2 border border-white/10 rounded">GitHub</a>
+            <section class="mt-14 grid md:grid-cols-2 gap-8">
+                  <div class="border border-hairline bg-surface p-8">
+                        <p class="text-[11px] uppercase tracking-[0.24em] text-champagne font-mono mb-5">Highlights</p>
+                        <ul class="space-y-3 text-sm text-muted">
+                              <li class="flex items-start gap-3"><span class="text-champagne font-mono text-xs mt-1">01</span><span>Sensor-driven real-time detection and alerting.</span></li>
+                              <li class="flex items-start gap-3"><span class="text-champagne font-mono text-xs mt-1">02</span><span>GSM module integration for remote notifications.</span></li>
+                              <li class="flex items-start gap-3"><span class="text-champagne font-mono text-xs mt-1">03</span><span>On-device buzzer and visual alerts for immediate response.</span></li>
+                        </ul>
+                  </div>
+                  <div class="border border-hairline bg-surface p-8">
+                        <p class="text-[11px] uppercase tracking-[0.24em] text-champagne font-mono mb-5">Tech Stack</p>
+                        <div class="flex gap-2.5 flex-wrap">
+                              <span class="px-3.5 py-2 border border-hairline bg-charcoal text-xs font-mono text-ivory">Arduino Uno</span>
+                              <span class="px-3.5 py-2 border border-hairline bg-charcoal text-xs font-mono text-ivory">GSM Module</span>
+                              <span class="px-3.5 py-2 border border-hairline bg-charcoal text-xs font-mono text-ivory">C++</span>
+                              <span class="px-3.5 py-2 border border-hairline bg-charcoal text-xs font-mono text-ivory">IoT</span>
+                        </div>
                   </div>
             </section>
       </main>
 
-      <footer class="p-6 text-center text-gray-400">© 2025 Shakhaoyat</footer>
+      <footer class="border-t border-hairline bg-charcoal">
+            <div class="max-w-7xl mx-auto px-6 lg:px-10 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+                  <p class="text-muted font-mono text-xs uppercase tracking-[0.18em]">&copy; 2025 Shakhaoyat Hossain Chad</p>
+                  <a href="index.html#projects" class="text-champagne hover:text-ivory text-xs font-mono uppercase tracking-[0.18em] transition-colors">Back to home</a>
+            </div>
+      </footer>
 </body>
 
 </html>
